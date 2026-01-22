@@ -1,0 +1,49 @@
+{
+    "expo": {
+        "name": "JEE Learning",
+        "slug": "jee-learning-app",
+        "version": "1.0.0",
+        "orientation": "portrait",
+        "icon": "./assets/images/icon.png",
+        "scheme": "jeelearning",
+        "userInterfaceStyle": "automatic",
+        "newArchEnabled": true,
+        "splash": {
+            "image": "./assets/images/splash-image.png",
+            "resizeMode": "contain",
+            "backgroundColor": "#0A0A0F"
+        },
+        "ios": {
+            "supportsTablet": true
+        },
+        "android": {
+            "adaptiveIcon": {
+                "foregroundImage": "./assets/images/adaptive-icon.png",
+                "backgroundColor": "#0A0A0F"
+            }
+        },
+        "web": {
+            "bundler": "metro",
+            "output": "static",
+            "favicon": "./assets/images/favicon.png"
+        },
+        "plugins": [
+            "expo-router",
+            [
+                "expo-camera",
+                {
+                    "cameraPermission": "Allow JEE Learning to access your camera for scanning questions"
+                }
+            ],
+            [
+                "expo-image-picker",
+                {
+                    "photosPermission": "Allow JEE Learning to access your photos for uploading questions"
+                }
+            ]
+        ],
+        "experiments": {
+            "typedRoutes": true
+        }
+    }
+}
